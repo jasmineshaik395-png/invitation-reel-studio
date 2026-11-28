@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211611">
+  <meta name="description" content="Create beautiful, personalized event invitations with Invitation Reel Studio.">
+  <title>Invitation Reel Studio — Make moments memorable</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Invitation Reel Studio home">
+        <span class="brand-mark">✳</span><span>invitation<span class="brand-light">reel</span><small>STUDIO</small></span>
+      </a>
+      <nav class="top-links"><a href="#studio">Studio</a><a href="#how">How it works</a><a href="#about">About</a></nav>
+      <button class="top-cta" id="topCreate">Create invitation <span>↗</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR MOMENT. YOUR STORY.</div>
+          <h1>Make every<br><em>moment</em> memorable.</h1>
+          <p class="hero-lede">Thoughtful invitations for life's most meaningful celebrations. Design yours in minutes, with a little help from a lot of style.</p>
+          <div class="hero-actions"><button class="primary-btn" id="heroCreate">Start creating <span>↗</span></button><a class="text-link" href="#studio">Explore the studio <span>↓</span></a></div>
+          <div class="hero-note"><span class="note-stars">✦ ✦ ✦</span><span>Made for your once-in-a-lifetime moments</span></div>
+        </div>
+        <div class="hero-art" aria-label="Decorative invitation preview">
+          <div class="sun-disc"></div><div class="hero-flower flower-one">✿</div><div class="hero-flower flower-two">✾</div>
+          <div class="floating-tag tag-top">A little something special</div>
+          <div class="hero-invite">
+            <div class="invite-ornament">❧</div><div class="hero-invite-small">TOGETHER WITH THEIR FAMILIES</div>
+            <div class="hero-invite-title">Aarav <i>&</i><br>Meera</div><div class="hero-invite-rule"></div>
+            <div class="hero-invite-small">INVITE YOU TO CELEBRATE</div><div class="hero-invite-date">THE WEDDING</div>
+            <div class="hero-invite-small">SATURDAY · 14 FEBRUARY 2027</div><div class="invite-ornament bottom">❧</div>
+          </div>
+          <div class="floating-tag tag-bottom">Designed with love <span>♥</span></div>
+        </div>
+      </section>
+
+      <section class="trust-strip"><span>CELEBRATE YOUR WAY</span><b>Weddings</b><i>✳</i><b>Birthdays</b><i>✳</i><b>Engagements</b><i>✳</i><b>Every occasion</b></section>
+
+      <section class="studio-section" id="studio">
+        <div class="section-heading"><div><div class="eyebrow">THE CREATIVE SPACE</div><h2>Your invitation, <em>your way.</em></h2></div><p>Choose a style, add your details, and watch your invitation come to life in the live preview.</p></div>
+        <div class="studio-grid">
+          <aside class="editor-panel">
+            <div class="panel-heading"><span class="step-number">01</span><div><b>Make it yours</b><small>Your details, your celebration</small></div></div>
+            <div class="field-group"><label for="eventType">WHAT ARE WE CELEBRATING?</label><select id="eventType"><option value="Wedding">Wedding</option><option value="Engagement">Engagement</option><option value="Birthday">Birthday</option><option value="Anniversary">Anniversary</option><option value="Baby Shower">Baby Shower</option><option value="Graduation">Graduation</option><option value="Celebration">Other celebration</option></select></div>
+            <div class="field-group"><label for="hostNames">NAMES / HOSTS</label><input id="hostNames" value="Aarav & Meera" maxlength="48" placeholder="e.g. Aarav & Meera"></div>
+            <div class="field-row"><div class="field-group"><label for="eventDate">DATE</label><input id="eventDate" type="date" value="2027-02-14"></div><div class="field-group"><label for="eventTime">TIME</label><input id="eventTime" type="time" value="18:30"></div></div>
+            <div class="field-group"><label for="venue">VENUE</label><input id="venue" value="The Grand Palace, Guntur" maxlength="90" placeholder="Venue and city"></div>
+            <div class="field-group"><label for="message">A PERSONAL NOTE <span class="optional">OPTIONAL</span></label><textarea id="message" rows="2" maxlength="150" placeholder="Your presence would make our day complete...">Your presence would make our day complete.</textarea></div>
+            <div class="field-group"><label for="hostLine">HOST LINE <span class="optional">OPTIONAL</span></label><input id="hostLine" value="Together with their families" maxlength="80"></div>
+            <div class="panel-divider"></div>
+            <div class="panel-heading compact"><span class="step-number">02</span><div><b>Choose your aesthetic</b><small>Find the feeling you love</small></div></div>
+            <div class="style-options">
+              <button class="style-card active" data-style="royal"><span class="style-swatch swatch-royal">✦</span><span><b>Royal</b><small>Rich & timeless</small></span><span class="check">✓</span></button>
+              <button class="style-card" data-style="minimal"><span class="style-swatch swatch-minimal">◌</span><span><b>Minimal</b><small>Quietly elegant</small></span><span class="check">✓</span></button>
+              <button class="style-card" data-style="floral"><span class="style-swatch swatch-floral">✿</span><span><b>Floral</b><small>Soft & romantic</small></span><span class="check">✓</span></button>
+            </div>
+            <div class="panel-divider"></div>
+            <div class="panel-heading compact"><span class="step-number">03</span><div><b>Make it personal</b><small>Fine-tune the finishing touches</small></div></div>
+            <div class="field-group"><label for="accentColor">ACCENT COLOUR</label><div class="color-row"><button class="color-dot selected" data-color="#c49a52" style="--dot:#c49a52" aria-label="Gold"></button><button class="color-dot" data-color="#a94e50" style="--dot:#a94e50" aria-label="Rose"></button><button class="color-dot" data-color="#667c68" style="--dot:#667c68" aria-label="Sage"></button><button class="color-dot" data-color="#71849a" style="--dot:#71849a" aria-label="Blue"></button><button class="color-dot" data-color="#7d648a" style="--dot:#7d648a" aria-label="Lavender"></button></div></div>
+            <div class="field-group"><label for="format">INVITATION FORMAT</label><select id="format"><option value="portrait">Portrait · Story format</option><option value="square">Square · Social post</option><option value="landscape">Landscape · Event screen</option></select></div>
+          </aside>
+
+          <section class="preview-panel">
+            <div class="preview-toolbar"><div><span class="live-dot"></span><b>Live preview</b><small>Updates as you create</small></div><div class="preview-tools"><button id="resetBtn" class="subtle-btn">↺ Reset</button><button id="fullscreenBtn" class="icon-btn" title="Toggle preview size">⛶</button></div></div>
+            <div class="preview-stage">
+              <div class="invitation royal" id="invitation" data-format="portrait">
+                <div class="invite-frame"><div class="preview-corner tl">❧</div><div class="preview-corner tr">❧</div><div class="preview-corner bl">❧</div><div class="preview-corner br">❧</div>
+                  <div class="preview-topline" id="previewHost">TOGETHER WITH THEIR FAMILIES</div>
+                  <div class="preview-flourish">✧</div>
+                  <div class="preview-names" id="previewNames">Aarav <i>&</i> Meera</div>
+                  <div class="preview-divider"><span></span>✦<span></span></div>
+                  <div class="preview-invite-line">REQUEST THE PLEASURE OF YOUR COMPANY</div>
+                  <div class="preview-event" id="previewEvent">THE WEDDING</div>
+                  <div class="preview-date" id="previewDate">SUNDAY · 14 FEBRUARY 2027</div>
+                  <div class="preview-time" id="previewTime">AT 6:30 PM</div>
+                  <div class="preview-venue" id="previewVenue">THE GRAND PALACE, GUNTUR</div>
+                  <p class="preview-message" id="previewMessage">Your presence would make our day complete.</p>
+                  <div class="preview-bottom">WITH LOVE <span>♥</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="preview-footer"><div><span class="preview-check">✓</span><span>Your design is saved in this browser while you work.</span></div><div class="export-actions"><button class="outline-btn" id="downloadSvg">Download design</button><button class="primary-btn small" id="printBtn">Print / Save PDF <span>↗</span></button></div></div>
+          </section>
+        </div>
+        <p class="disclaimer">Preview and export tools create a digital invitation design. Animated video rendering is not included in this browser demo.</p>
+      </section>
+
+      <section class="how-section" id="how"><div class="eyebrow">A LITTLE MAGIC, THREE STEPS</div><h2>From idea to <em>invitation.</em></h2><div class="steps"><article><span>01</span><div class="step-icon">✎</div><h3>Share your details</h3><p>Tell us what you're celebrating, who's invited, and where the magic happens.</p></article><article><span>02</span><div class="step-icon">✿</div><h3>Find your style</h3><p>Explore Royal, Minimal and Floral looks, then personalize the colour and format.</p></article><article><span>03</span><div class="step-icon">↗</div><h3>Save & share</h3><p>Download your design as an SVG or print it to PDF, ready to send to your guests.</p></article></div></section>
+
+      <section class="closing" id="about"><div class="closing-flower">✿</div><div class="eyebrow">THE BEST STORIES ARE SHARED</div><h2>Make room for <em>memories.</em></h2><p>Every celebration starts with an invitation. Make yours feel like you.</p><button class="light-btn" id="bottomCreate">Create your invitation ↗</button></section>
+    </main>
+    <footer><a class="brand footer-brand" href="#"><span class="brand-mark">✳</span><span>invitation<span class="brand-light">reel</span><small>STUDIO</small></span></a><span>Made for meaningful moments.</span><span>© <span id="year"></span> Invitation Reel Studio</span></footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <script src="script.js"></script>
+</body></html>
